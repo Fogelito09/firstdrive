@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Assistant — FirstDrive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="ai-page">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo">FirstDrive<span class="logo-dot">.</span></a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="manual-search.html" class="nav-link">Search</a>
+        <a href="ai-assistant.html" class="nav-link active">AI Assistant</a>
+        <a href="about.html" class="nav-link">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="manual-search.html" class="btn btn-primary">Browse Cars</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Chat Page -->
+  <div class="chat-page">
+    <div class="chat-container">
+
+      <div class="chat-header">
+        <h2>FirstDrive AI Assistant</h2>
+        <p>Your smart car advisor for Israel's market &mdash; powered by Claude</p>
+      </div>
+
+      <div class="messages-area" id="messages-area"></div>
+
+      <div class="chat-input-row">
+        <textarea
+          class="chat-textarea"
+          id="chat-input"
+          placeholder="Type a message&hellip; (Enter to send, Shift+Enter for new line)"
+          rows="1"
+        ></textarea>
+        <button class="chat-send-btn" id="send-btn" aria-label="Send message">&#9654;</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/ai.js"></script>
+</body>
+</html>

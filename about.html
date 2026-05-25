@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — FirstDrive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo">FirstDrive<span class="logo-dot">.</span></a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="manual-search.html" class="nav-link">Search</a>
+        <a href="ai-assistant.html" class="nav-link">AI Assistant</a>
+        <a href="about.html" class="nav-link active">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="ai-assistant.html" class="btn btn-primary">Try AI</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h1>About FirstDrive</h1>
+    <p>A smarter starting point for your first car in Israel.</p>
+  </div>
+
+  <!-- Content -->
+  <section class="about-content">
+
+    <div class="about-sections">
+      <div class="about-block anim-ready">
+        <h2>What is FirstDrive?</h2>
+        <p>FirstDrive is a car discovery platform built for first-time buyers in Israel. We surface listings from the country's top automotive marketplaces &mdash; Yad2, iCar, and AutoTrader &mdash; and present them in a clean, no-jargon interface designed for people who've never bought a car before. Everything you need to make a confident first purchase, nothing you don't.</p>
+      </div>
+      <div class="about-block anim-ready">
+        <h2>Why we built it</h2>
+        <p>Buying your first car is overwhelming. Dozens of platforms, thousands of listings, no clear starting point &mdash; especially on a limited budget. We built FirstDrive to cut through the noise. Browse manually with smart filters, or simply describe what you need to our AI and let it figure out the rest. Either way, you go from confused to confident.</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-section anim-ready">
+      <h2>Get in touch</h2>
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="contact-name">Name</label>
+          <input
+            type="text"
+            id="contact-name"
+            class="form-input"
+            placeholder="Your name"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="contact-email">Email</label>
+          <input
+            type="email"
+            id="contact-email"
+            class="form-input"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="contact-message">Message</label>
+          <textarea
+            id="contact-message"
+            class="form-textarea"
+            placeholder="Tell us what you think, or ask anything&hellip;"
+            required
+          ></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <div class="form-success" id="form-success">
+          Thanks for reaching out &mdash; we&rsquo;ll get back to you soon.
+        </div>
+      </form>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 FirstDrive &mdash; Made for first-time buyers in Israel.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

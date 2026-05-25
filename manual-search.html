@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual Search — FirstDrive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo">FirstDrive<span class="logo-dot">.</span></a>
+      </div>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="manual-search.html" class="nav-link active">Search</a>
+        <a href="ai-assistant.html" class="nav-link">AI Assistant</a>
+        <a href="about.html" class="nav-link">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="ai-assistant.html" class="btn btn-primary">Try AI</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h1>Find your car</h1>
+    <p>Search and filter listings from Yad2, iCar, and AutoTrader.</p>
+  </div>
+
+  <!-- Search Row -->
+  <section class="search-section">
+    <div class="search-row">
+      <input
+        type="text"
+        id="search-input"
+        class="search-input"
+        placeholder="Search by brand, model, year&hellip;"
+      />
+      <button id="filters-btn" class="btn btn-primary">Filters</button>
+      <button id="search-btn" class="btn btn-primary">Search</button>
+    </div>
+  </section>
+
+  <!-- Filter Overlay -->
+  <div class="filter-overlay" id="filter-overlay"></div>
+
+  <!-- Filter Panel -->
+  <aside class="filter-panel" id="filter-panel">
+    <div class="filter-panel-header">
+      <h3>Filters</h3>
+      <button class="filter-close" id="filter-close" aria-label="Close filters">&#10005;</button>
+    </div>
+
+    <div class="filter-panel-body">
+
+      <div class="filter-group">
+        <div class="filter-group-label">Brand</div>
+        <div class="pill-group" data-filter="brand">
+          <span class="pill" data-value="Toyota">Toyota</span>
+          <span class="pill" data-value="Hyundai">Hyundai</span>
+          <span class="pill" data-value="Kia">Kia</span>
+          <span class="pill" data-value="Mazda">Mazda</span>
+          <span class="pill" data-value="Honda">Honda</span>
+          <span class="pill" data-value="Volkswagen">Volkswagen</span>
+          <span class="pill" data-value="Skoda">Skoda</span>
+          <span class="pill" data-value="Suzuki">Suzuki</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-group-label">Price Range</div>
+        <div class="pill-group" data-filter="price">
+          <span class="pill" data-value="under50">Under &#8362;50K</span>
+          <span class="pill" data-value="50-100">&#8362;50K&ndash;100K</span>
+          <span class="pill" data-value="100-150">&#8362;100K&ndash;150K</span>
+          <span class="pill" data-value="over150">Over &#8362;150K</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-group-label">Kilometers</div>
+        <div class="pill-group" data-filter="km">
+          <span class="pill" data-value="under50k">Under 50K</span>
+          <span class="pill" data-value="50-100k">50K&ndash;100K</span>
+          <span class="pill" data-value="100-150k">100K&ndash;150K</span>
+          <span class="pill" data-value="over150k">Over 150K</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-group-label">Condition</div>
+        <div class="pill-group" data-filter="condition">
+          <span class="pill" data-value="New">New</span>
+          <span class="pill" data-value="Used">Used</span>
+          <span class="pill" data-value="Certified">Certified</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-group-label">Fuel Type</div>
+        <div class="pill-group" data-filter="fuel">
+          <span class="pill" data-value="Petrol">Petrol</span>
+          <span class="pill" data-value="Hybrid">Hybrid</span>
+          <span class="pill" data-value="Electric">Electric</span>
+          <span class="pill" data-value="Diesel">Diesel</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-group-label">Source</div>
+        <div class="pill-group" data-filter="source">
+          <span class="pill" data-value="Yad2">Yad2</span>
+          <span class="pill" data-value="iCar">iCar</span>
+          <span class="pill" data-value="AutoTrader">AutoTrader</span>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-group-label">Transmission</div>
+        <div class="pill-group" data-filter="transmission">
+          <span class="pill" data-value="Automatic">Automatic</span>
+          <span class="pill" data-value="Manual">Manual</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="filter-panel-footer">
+      <button id="clear-filters-btn" class="btn btn-secondary" style="flex: 1;">Clear All</button>
+      <button id="apply-filters-btn" class="btn btn-primary" style="flex: 2;">Apply Filters</button>
+    </div>
+  </aside>
+
+  <!-- Results -->
+  <section class="results-section">
+    <div class="results-header">
+      <span class="results-count" id="results-count"></span>
+    </div>
+    <div class="results-grid" id="results-grid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 FirstDrive &mdash; Made with care for first-time buyers in Israel.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
